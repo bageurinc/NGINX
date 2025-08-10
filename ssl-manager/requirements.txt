@@ -1,0 +1,10 @@
+httpx==0.25.2
+redis[hiredis]==5.0.1
+cryptography==41.0.7
+acme==2.7.4
+certbot==2.7.4
+dnspython==2.4.2
+aiofiles==23.2.1
+pydantic==2.5.0
+click==8.1.7
+apscheduler==3.10.4
